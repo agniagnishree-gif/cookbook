@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Indian Cookbook</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1>🍲 Indian Cookbook</h1>
+        <input type="text" id="searchInput" placeholder="Search recipes...">
+        <button onclick="searchRecipes()">Search</button>
+    </header>
+
+    <main>
+        <section id="recipesSection"></section>
+
+        <section id="submitRecipeSection">
+            <h2>Submit Your Recipe</h2>
+            <form id="recipeForm">
+                <input type="text" id="recipeTitle" placeholder="Recipe Title" required><br>
+                <textarea id="recipeContent" placeholder="Describe your recipe..." required></textarea><br>
+                <label>
+                    Price (leave blank if free):
+                    <input type="number" id="recipePrice" placeholder="e.g. 50">
+                </label><br>
+                <button type="submit">Add Recipe</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Comments</h3>
+        <textarea id="commentBox" placeholder="Write your comment here..."></textarea><br>
+        <button onclick="submitComment()">Post Comment</button>
+        <div id="commentsSection"></div>
+    </footer>
+
+    <script src="index.js"></script>
+    <img\>
+</body>
+</html>
